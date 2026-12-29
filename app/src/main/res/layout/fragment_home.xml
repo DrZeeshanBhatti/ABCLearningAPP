@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".HomeFragment" >
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="14dp"
+        app:cardUseCompatPadding="true"
+        app:contentPadding="5dp">
+
+        <TextView
+            android:id="@+id/AHeading"
+            android:layout_width="match_parent"
+            android:layout_height="109dp"
+            android:background="#2196F3"
+            android:gravity="center"
+            android:text="ABC Learning APP"
+            android:textColor="#FFEB3B"
+            android:textSize="44sp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="14dp"
+        app:cardUseCompatPadding="true"
+        app:contentPadding="10dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@android:drawable/btn_star_big_on" />
+    </androidx.cardview.widget.CardView>
+</LinearLayout>
